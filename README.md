@@ -29,8 +29,6 @@ As a BSAI student at Air University Islamabad, I enjoy building AI-powered appli
 
 ## Certifications
 
-🏅 Harvard CS50P – Introduction to Programming with Python 
-
 🏅 Deloitte Data Analytics Virtual Job Simulation
 
 🏅 Kaggle Machine Learning Certificate
